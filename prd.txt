@@ -1,0 +1,77 @@
+Objective
+The purpose of this assignment is to provide students with hands-on experience in performing
+a structured technical debt inventory and analysis on a real-world codebase. Students will
+evaluate software assets, collect relevant quality metrics, identify and classify technical debt,
+estimate remediation cost, and propose prioritization strategies.
+In addition, each student is required to perform manual calculations on selected code files to
+demonstrate individual understanding of key metrics.
+
+Codebase/Project Selection
+• Each group must select a unique project (no duplicates within the same section). A
+Google Sheet will be shared with you to keep track of this.
+• Acceptable systems must meet the following criteria:
+o Size: 5,000 – 12,000 lines of code (LOC) (in bussiness logic)
+o Structure: Minimum of 10 classes/modules
+o Complexity: Contains non-trivial decision logic (not boilerplate only)
+o Language: Java, Python, C#, C++, or React (JavaScript/TypeScript)
+• Open-source repositories or pre-approved in-house projects are acceptable.
+
+Assignment Requirements:
+
+A. Group Report
+The report must include:
+
+1. Project Overview
+o Repository URL and commit hash  https://github.com/joke2k/faker
+o System description and purpose
+o Approximate LOC and module count
+
+2. Inventory Analysis
+
+o List of project assets (code, libraries, configurations, tests, documentation, UI)
+o Classification table (e.g., Active / Deprecated / Reusable)
+o Quality Metrics
+o Dependency Mapping
+
+3. Tool-Based Metrics (SonarQube or anyother)
+
+o Cyclomatic Complexity
+o Cognitive Complexity
+
+o Code Duplication (%)
+o Test Coverage (%) (Statement and Branch)
+o Bugs, Vulnerabilities, and Code Smells
+o Maintainability Index (if available)
+
+4. Debt Identification
+o Mapping of weaknesses to technical debt types (e.g., code debt, design debt,
+documentation debt)
+o At least three types of debt must be illustrated with concrete examples
+
+5. Remediation Cost and Debt Ratio
+o Report tool outputs and explain the remediation cost calculation
+o Compute the Technical Debt Ratio with justification
+
+6. Prioritization Strategy
+o Apply any two prioritization techniques (e.g., Risk-Based Analysis, Hotspot
+Analysis, Cost of Delay, Weighted Scoring Model, Impact-Urgency Matrix etc)
+o Justify prioritization order with evidence
+
+7. Reflection
+o Lessons learned, trade-offs considered, and implications for software
+maintenance and evolution
+
+B. Individual Component (per student)
+Each student must:
+1. Select two non-trivial code files from the chosen project (approx. 50+ LOC each).
+2. Perform the following manual calculations by hand (to be scanned and submitted):
+o Cyclomatic Complexity
+o Cognitive Complexity (stepwise calculation)
+o Comment Density
+3. Write a short interpretation (1–2 paragraphs per file) discussing:
+o Observed risks
+o Technical debt implications
+o Maintenance concerns
+
+Manual calculations are mandatory. Scanned handwritten work must be included as an
+appendix to the group report.
